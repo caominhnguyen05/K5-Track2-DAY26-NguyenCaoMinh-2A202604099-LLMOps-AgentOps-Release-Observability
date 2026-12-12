@@ -1,0 +1,3 @@
+v2.yaml [sha256:8dfe1636ec70361a] dataset ds-d1c793c04f
+  n=20 (chấm 20, coverage 100.0%) | score 83.3% [cat 80.0%, pri 85.0%, esc 85.0%] | json_valid 90.0% | tool_err 0.0% | p95 1160 ms | cost/item $0.000093
+  report: submission\reports\eval-v2-peak-8dfe1636.json

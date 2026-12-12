@@ -1,0 +1,1 @@
+Đã rollback: production -> v2 (release rel-543706b32f)

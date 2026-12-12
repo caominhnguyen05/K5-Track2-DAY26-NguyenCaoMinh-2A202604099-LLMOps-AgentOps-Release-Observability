@@ -1,0 +1,3 @@
+v3-hotfix.yaml [sha256:c4fcf62d9ba0fcb8] dataset ds-f8f286cb12
+  n=20 (chấm 20, coverage 100.0%) | score 55.0% [cat 60.0%, pri 55.0%, esc 50.0%] | json_valid 85.0% | tool_err 0.0% | p95 1158 ms | cost/item $0.000093
+  report: C:\Users\minhn\Documents\vin-ai\K5-Track2-DAY26-NguyenCaoMinh-2A202604099-LLMOps-AgentOps-Release-Observability\submission\reports\eval-v3-hotfix-c4fcf62d.json
