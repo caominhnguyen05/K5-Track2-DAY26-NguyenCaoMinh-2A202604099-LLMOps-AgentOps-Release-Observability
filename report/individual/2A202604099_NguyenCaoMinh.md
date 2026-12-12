@@ -6,12 +6,12 @@
 
 ## 1. Thông tin
 
-- Họ tên:
-- MSSV (trùng `student.yaml`):
-- Email:
-- Link repository:
+- Họ tên: Nguyễn Cao Minh
+- MSSV (trùng `student.yaml`): 2A202604099
+- Email: 26ai.minhnc@vinuni.edu.vn
+- Link repository: 
 - Dataset version (in ra khi chạy `eval`):
-- Hệ điều hành / Python:
+- Hệ điều hành / Python: 
 
 ## 2. CP1 — Trace agent ADK
 
