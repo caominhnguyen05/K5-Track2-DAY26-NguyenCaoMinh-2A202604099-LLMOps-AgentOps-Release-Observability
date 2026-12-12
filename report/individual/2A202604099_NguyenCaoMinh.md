@@ -135,4 +135,4 @@
 ## 10. Tài liệu tham khảo
 
 - Tài liệu đã dùng: slide Day26 (§2–§5); Langfuse Cookbook "Observability for Google ADK"; tài liệu Langfuse về `propagate_attributes` và `create_score`; README/CHECKPOINTS/RUBRIC của lab.
-- Công cụ AI đã dùng: Claude Code, dùng để hoàn thành các TODO (CP1, `compute_digest`, `decide`, `decide_and_record`, `assign`/`abort`, `psi`), soạn `v2.yaml` sau khi đọc mô tả của mock LLM, chạy CLI, chụp ảnh Langfuse/GitHub và soạn nháp báo cáo này. Mọi số liệu trong báo cáo lấy từ report, trace và audit của chính lần chạy này.
+- Công cụ AI đã dùng: Claude Code, dùng để hoàn thành các TODO (CP1, `compute_digest`, `decide`, `decide_and_record`, `assign`/`abort`, `psi`), soạn `v2.yaml` sau khi đọc mô tả của mock LLM, chạy CLI, và soạn nháp báo cáo này. Mọi số liệu trong báo cáo lấy từ report, trace và audit của chính lần chạy này.
